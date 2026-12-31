@@ -1,0 +1,74 @@
+
+heavy-elements-lanthanides-actinides/
+│
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── structures/
+│   ├── atomic_structure.py
+│   ├── crystal_builder.py
+│   ├── supercell_generator.py
+│   ├── oxide_structures.py
+│   └── molecular_complexes.py
+│
+├── relativistic_dft/
+│   ├── scalar_relativistic.py
+│   ├── zora_calculations.py
+│   ├── soc_calculations.py
+│   ├── relativistic_basis_sets.py
+│   └── heavy_element_geometry.py
+│
+├── lanthanides/
+│   ├── f_orbital_analysis.py
+│   ├── oxidation_state.py
+│   ├── magnetic_properties.py
+│   ├── lanthanide_complexes.py
+│   └── lanthanide_oxides.py
+│
+├── actinides/
+│   ├── actinide_oxides.py
+│   ├── oxidation_states.py
+│   ├── 5f_electronic_structure.py
+│   ├── actinide_complexes.py
+│   └── correlation_analysis.py
+│
+├── electronic_structure/
+│   ├── band_structure.py
+│   ├── density_of_states.py
+│   ├── projected_dos.py
+│   ├── orbital_population.py
+│   └── charge_analysis.py
+│
+├── magnetic_properties/
+│   ├── spin_polarization.py
+│   ├── magnetic_moments.py
+│   ├── magnetic_ordering.py
+│   └── soc_magnetic_anisotropy.py
+│
+├── thermodynamics/
+│   ├── formation_energy.py
+│   ├── phase_stability.py
+│   ├── defect_formation.py
+│   └── reaction_energetics.py
+│
+├── molecular_dynamics/
+│   ├── aimd_workflow.py
+│   ├── thermal_stability.py
+│   └── diffusion_analysis.py
+│
+├── machine_learning/
+│   ├── potential_training.py
+│   ├── active_learning.py
+│   └── model_validation.py
+│
+├── analysis/
+│   ├── f_orbital_visualization.py
+│   ├── dos_visualization.py
+│   ├── charge_density.py
+│   └── magnetic_analysis.py
+│
+├── input/
+│   └── pseudopotentials/
+│
+└── output/
